@@ -1,0 +1,5 @@
+Derleyici: GCC 13.1.0
+MinGW-w64: 11.0.0
+Optimizasyon: kapali (Debug, -O0)
+Zamanlayici: QueryPerformanceCounter, frekans 10000000 Hz
+Tohum (seed): 2026
